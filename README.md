@@ -153,7 +153,8 @@ Security was implemented using AWS and GitHub best practices.
 - 📦 Private Amazon ECR access
 - 🏷️ Git SHA image versioning
 - 💾 Encrypted Amazon EBS gp3 storage
-- > **Note:** The credentials in `k8s/` are demo placeholders. Replace them before any real use, and manage them with a secrets manager.
+  
+  > **Note:** The credentials in `k8s/` are demo placeholders. Replace them before any real use, and manage them with a secrets manager.
 
 <p align="center">
 <a href="#top">⬆️ Back to Top</a>
