@@ -522,3 +522,6 @@ The final validation confirmed that all project resources were successfully remo
 <p align="center">
 <a href="#top">⬆️ Back to Top</a>
 </p>
+
+## Credits
+Application based on [redhat-developer-demos/namegen](https://github.com/redhat-developer-demos/namegen), originally by Bob Reselman (MIT License). The infrastructure, Kubernetes manifests and CI/CD pipeline were added as part of this project.
